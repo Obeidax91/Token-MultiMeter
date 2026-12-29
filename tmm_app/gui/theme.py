@@ -49,8 +49,11 @@ def save_settings(s):
 
 def resource(*parts):
     """Pfad zu mitgelieferten Dateien, auch in der ausführbaren Datei (PyInstaller)."""
-    base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-    return os.path.join(base, *parts)
+    if hasattr(sys, "_MEIPASS"):
+        return os.path.join(sys._MEIPASS, *parts)
+    pkg = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # tmm_app/ (auch bei pip install)
+    inside = os.path.join(pkg, *parts)
+    return inside if os.path.exists(inside) else os.path.join(os.path.dirname(pkg), *parts)
 
 
 def open_path(path):

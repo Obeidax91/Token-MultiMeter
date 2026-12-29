@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Obeidax91/TokenMultiMeter/releases"><img alt="Release" src="https://img.shields.io/github/v/release/Obeidax91/TokenMultiMeter?include_prereleases&label=release&color=2DD4BF&style=flat-square"></a>
+  <a href="https://github.com/Obeidax91/Token-MultiMeter/releases"><img alt="Release" src="https://img.shields.io/github/v/release/Obeidax91/Token-MultiMeter?include_prereleases&label=release&color=2DD4BF&style=flat-square"></a>
   <img alt="Status" src="https://img.shields.io/badge/status-beta-F59E0B?style=flat-square">
   <img alt="Platforms" src="https://img.shields.io/badge/Windows%20·%20macOS%20·%20Linux-1F2937?style=flat-square">
   <img alt="Python" src="https://img.shields.io/badge/python-3.10+-3B82F6?style=flat-square&logo=python&logoColor=white">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Obeidax91/TokenMultiMeter/releases"><b>⬇&nbsp; Download</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Obeidax91/Token-MultiMeter/releases"><b>⬇&nbsp; Download</b></a> &nbsp;·&nbsp;
   <a href="#-watch-the-intro--tutorial"><b>▶&nbsp; Video</b></a> &nbsp;·&nbsp;
   <a href="#-quick-start"><b>🚀&nbsp; Quick start</b></a> &nbsp;·&nbsp;
   <a href="#-deutsch"><b>🇩🇪&nbsp; Deutsch</b></a>
@@ -133,7 +133,7 @@ Same model file, same Ollama version, same settings, no swap, no background load
 ollama pull qwen3:14b
 ```
 
-**2. Get TokenMultiMeter** from [Releases](https://github.com/Obeidax91/TokenMultiMeter/releases)
+**2. Get TokenMultiMeter** from [Releases](https://github.com/Obeidax91/Token-MultiMeter/releases)
 
 | System | File | First start |
 |---|---|---|
@@ -152,8 +152,8 @@ ollama pull qwen3:14b
 <summary><b>Run from source</b></summary>
 
 ```bash
-git clone https://github.com/Obeidax91/TokenMultiMeter.git
-cd TokenMultiMeter
+git clone https://github.com/Obeidax91/Token-MultiMeter.git
+cd Token-MultiMeter
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -190,7 +190,7 @@ PRUEFSTAND_DEMO=dell python tokenmultimeter.py --central --ollama http://127.0.0
 
 ```bash
 pip install -r requirements-build.txt
-python build.py
+python build_app.py
 ```
 
 Every platform has to be built on itself. GitHub Actions does this automatically: pushing a tag like `v0.3.0` builds Windows, macOS and Linux and attaches the files to a release.
@@ -230,7 +230,7 @@ cost per 1M tokens         = energy × electricity price  (+ purchase price spre
 
 This is the first public version. It has been tested on Ubuntu and macOS (Apple Silicon); Windows and NVIDIA multi-GPU setups need more real-world testing.
 
-**Feedback is very welcome.** Found a bug or have an idea? Open an [issue](https://github.com/Obeidax91/TokenMultiMeter/issues) and, if possible, attach the `raw_data.json` of the run.
+**Feedback is very welcome.** Found a bug or have an idea? Open an [issue](https://github.com/Obeidax91/Token-MultiMeter/issues) and, if possible, attach the `raw_data.json` of the run.
 
 <br>
 
@@ -246,7 +246,7 @@ This is the first public version. It has been tested on Ubuntu and macOS (Apple 
 **So geht's**
 
 1. [Ollama](https://ollama.com) installieren und ein Modell laden: `ollama pull qwen3:14b`
-2. TokenMultiMeter unter [Releases](https://github.com/Obeidax91/TokenMultiMeter/releases) herunterladen und als **Zentrale** starten
+2. TokenMultiMeter unter [Releases](https://github.com/Obeidax91/Token-MultiMeter/releases) herunterladen und als **Zentrale** starten
 3. Optional auf weiteren Rechnern TokenMultiMeter als **Helfer** starten. Die Zentrale findet sie im Heimnetz automatisch, der 4-stellige Code wird einmal eingegeben
 4. Modell wählen, **Test starten**. Bericht, Ergebnisbild und Rohdaten landen in `~/TokenMultiMeter`
 
@@ -254,7 +254,7 @@ Die Oberfläche und die **eingebaute Bedienungsanleitung** (F1) gibt es auf Deut
 
 **Datenschutz:** Berichte enthalten keine Rechner- oder Benutzernamen, Pfade oder IP-Adressen. TokenMultiMeter sendet nichts ins Internet.
 
-**Beta:** Über Feedback freue ich mich sehr, am besten als [Issue](https://github.com/Obeidax91/TokenMultiMeter/issues).
+**Beta:** Über Feedback freue ich mich sehr, am besten als [Issue](https://github.com/Obeidax91/Token-MultiMeter/issues).
 
 </details>
 

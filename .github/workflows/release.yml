@@ -28,7 +28,7 @@ jobs:
       - name: Dependencies
         run: pip install -r requirements-build.txt
       - name: Build
-        run: python build.py
+        run: python build_app.py
       - uses: actions/upload-artifact@v4
         with:
           name: TokenMultiMeter-${{ matrix.os }}

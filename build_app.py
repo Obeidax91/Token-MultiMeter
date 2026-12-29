@@ -3,7 +3,7 @@
 Builds TokenMultiMeter as an executable for the current operating system.
 
     pip install -r requirements-build.txt
-    python build.py
+    python build_app.py
 
 Ergebnis / output: dist/TokenMultiMeter-<version>-<system>.(zip|exe|tar.gz)
 """

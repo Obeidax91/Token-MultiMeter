@@ -1,0 +1,62 @@
+# Builds TokenMultiMeter for Windows, macOS (Apple Silicon + Intel) and Linux.
+# Start: push a tag like "v0.3.0", or run it manually under "Actions".
+name: Build TokenMultiMeter
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, macos-15-intel, ubuntu-22.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Linux packages
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y python3-tk
+      - name: Dependencies
+        run: pip install -r requirements-build.txt
+      - name: Build
+        run: python build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TokenMultiMeter-${{ matrix.os }}
+          path: |
+            dist/*.exe
+            dist/*.zip
+            dist/*.tar.gz
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: TokenMultiMeter ${{ github.ref_name }} (Beta)
+          body_path: docs/release-notes.md
+          prerelease: ${{ startsWith(github.ref_name, 'v0.') }}
+          files: |
+            dist/*.exe
+            dist/*.zip
+            dist/*.tar.gz
+
+  video:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: TokenMultiMeter ${{ github.ref_name }} (Beta)
+          body_path: docs/release-notes.md
+          prerelease: ${{ startsWith(github.ref_name, 'v0.') }}
+          files: docs/video/TokenMultiMeter-Intro-and-Tutorial.mp4

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=TokenMultiMeter
+Comment=Fair benchmarks for local AI models
+Exec=TokenMultiMeter
+Icon=tokenmultimeter
+Categories=Utility;Development;
+Terminal=false

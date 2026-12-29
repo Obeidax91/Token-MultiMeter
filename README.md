@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Obeidax91/Token-MultiMeter/releases"><img alt="Release" src="https://img.shields.io/github/v/release/Obeidax91/Token-MultiMeter?include_prereleases&label=release&color=2DD4BF&style=flat-square"></a>
+  <a href="https://pypi.org/project/tokenmultimeter/"><img alt="PyPI" src="https://img.shields.io/pypi/v/tokenmultimeter?label=pypi&color=3B82F6&style=flat-square"></a>
   <img alt="Status" src="https://img.shields.io/badge/status-beta-F59E0B?style=flat-square">
   <img alt="Platforms" src="https://img.shields.io/badge/Windows%20·%20macOS%20·%20Linux-1F2937?style=flat-square">
   <img alt="Python" src="https://img.shields.io/badge/python-3.10+-3B82F6?style=flat-square&logo=python&logoColor=white">
@@ -142,6 +143,13 @@ ollama pull qwen3:14b
 | macOS (Intel) | `TokenMultiMeter-…-macOS-x64.zip` | Unzip, right-click → *Open* → *Open* |
 | Linux | `TokenMultiMeter-…-Linux-x64.tar.gz` | Unpack, run `./TokenMultiMeter/TokenMultiMeter` |
 
+**Or install with pip** (Python 3.10+ with Tkinter)
+
+```bash
+pip install tokenmultimeter
+tokenmultimeter
+```
+
 **3. Measure**
 
 1. Open TokenMultiMeter and choose **Control center**.
@@ -246,7 +254,7 @@ This is the first public version. It has been tested on Ubuntu and macOS (Apple 
 **So geht's**
 
 1. [Ollama](https://ollama.com) installieren und ein Modell laden: `ollama pull qwen3:14b`
-2. TokenMultiMeter unter [Releases](https://github.com/Obeidax91/Token-MultiMeter/releases) herunterladen und als **Zentrale** starten
+2. TokenMultiMeter unter [Releases](https://github.com/Obeidax91/Token-MultiMeter/releases) herunterladen oder mit `pip install tokenmultimeter` installieren und als **Zentrale** starten
 3. Optional auf weiteren Rechnern TokenMultiMeter als **Helfer** starten. Die Zentrale findet sie im Heimnetz automatisch, der 4-stellige Code wird einmal eingegeben
 4. Modell wählen, **Test starten**. Bericht, Ergebnisbild und Rohdaten landen in `~/TokenMultiMeter`
 

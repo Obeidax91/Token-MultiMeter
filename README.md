@@ -19,15 +19,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Obeidax91/Token-MultiMeter/releases"><b>⬇&nbsp; Download</b></a> &nbsp;·&nbsp;
-  <a href="#-watch-the-intro--tutorial"><b>▶&nbsp; Video</b></a> &nbsp;·&nbsp;
-  <a href="#-quick-start"><b>🚀&nbsp; Quick start</b></a> &nbsp;·&nbsp;
-  <a href="#-deutsch"><b>🇩🇪&nbsp; Deutsch</b></a>
+  <a href="https://github.com/Obeidax91/Token-MultiMeter/releases"><b>↓&nbsp; Download</b></a> &nbsp;·&nbsp;
+  <a href="#-watch-the-intro--tutorial"><b>▸&nbsp; Video</b></a> &nbsp;·&nbsp;
+  <a href="#-quick-start"><b>→&nbsp; Quick start</b></a> &nbsp;·&nbsp;
+  <a href="#-deutsch"><b>DE&nbsp; Deutsch</b></a>
 </p>
 
 <br>
 
-## ▶ Watch the intro & tutorial
+## ▸ Watch the intro & tutorial
 
 <p align="center">
   <a href="docs/video/TokenMultiMeter-Intro-and-Tutorial.mp4">
@@ -38,25 +38,25 @@
 
 <br>
 
-## ✨ What TokenMultiMeter does
+## ▸ What TokenMultiMeter does
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### ⚡ Speed
+### ↗ Speed
 Load time, answer speed (tokens per second) and prompt reading speed, the number that matters for RAG and long documents.
 
 </td>
 <td width="33%" valign="top">
 
-### 🔌 Power
+### ϟ Power
 Watts in three states: no model, model loaded but idle, and model answering. Read from the real sensors: NVIDIA, AMD and Apple Silicon.
 
 </td>
 <td width="33%" valign="top">
 
-### 💶 Cost per token
+### € Cost per token
 Energy and cost per **1 million tokens**, from your electricity price, optionally including the purchase price of each device, compared with a cloud price.
 
 </td>
@@ -64,19 +64,19 @@ Energy and cost per **1 million tokens**, from your electricity price, optionall
 <tr>
 <td valign="top">
 
-### 🌡️ Sustained load
+### ° Sustained load
 Several long answers in a row show whether a computer heats up and slows down (throttling).
 
 </td>
 <td valign="top">
 
-### 🖧 Many computers
+### ⇄ Many computers
 Start TokenMultiMeter as a **helper** on other computers. The control center finds them on the home network and measures all of them at the same time.
 
 </td>
 <td valign="top">
 
-### ⚖️ Fair comparison
+### = Fair comparison
 Same model file, same Ollama version, same settings, no swap, no background load. TokenMultiMeter checks all of it and warns you if something differs.
 
 </td>
@@ -89,7 +89,7 @@ Same model file, same Ollama version, same settings, no swap, no background load
 
 <br>
 
-## 🖥️ A look inside
+## ▸ A look inside
 
 <p align="center">
   <img src="docs/media/main-window.png" alt="TokenMultiMeter main window after a measurement" width="100%">
@@ -126,7 +126,7 @@ Same model file, same Ollama version, same settings, no swap, no background load
 
 <br>
 
-## 🚀 Quick start
+## ▸ Quick start
 
 **1. Install [Ollama](https://ollama.com) and pull a model**
 
@@ -207,7 +207,7 @@ Every platform has to be built on itself. GitHub Actions does this automatically
 
 <br>
 
-## 📊 What you get
+## ▸ What you get
 
 | File | Content |
 |---|---|
@@ -225,7 +225,7 @@ cost per 1M tokens         = energy × electricity price  (+ purchase price spre
 
 <br>
 
-## 🔒 Privacy
+## ▸ Privacy
 
 - Reports contain **no host names, user names, paths or IP addresses**. They are meant to be shared.
 - TokenMultiMeter sends **nothing to the internet**. Control center and helpers only talk inside your home network.
@@ -234,7 +234,7 @@ cost per 1M tokens         = energy × electricity price  (+ purchase price spre
 
 <br>
 
-## 🧪 Beta
+## ▸ Beta
 
 This is the first public version. It has been tested on Ubuntu and macOS (Apple Silicon); Windows and NVIDIA multi-GPU setups need more real-world testing.
 
@@ -242,7 +242,7 @@ This is the first public version. It has been tested on Ubuntu and macOS (Apple 
 
 <br>
 
-## 🇩🇪 Deutsch
+## ▸ Deutsch
 
 <details>
 <summary><b>Kurzbeschreibung auf Deutsch</b></summary>
@@ -268,7 +268,7 @@ Die Oberfläche und die **eingebaute Bedienungsanleitung** (F1) gibt es auf Deut
 
 <br>
 
-## 📄 License
+## ▸ License
 
 [MIT](LICENSE). Free to use, change and share.
 
